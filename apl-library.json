@@ -2,7 +2,7 @@
   "name": "timeloop",
   "package": "timeloop",
   "version": "1.0.0",
-  "title": "مكتبة timeloop — مكتبة timeloop للغة APL للغة APL",
+  "title": "مكتبة timeloop للغة APL",
   "description": "مكتبة timeloop للغة APL. كلمات عربية للغة APL تلف حزمة timeloop.",
   "entry": "timeloop_funcs.py",
   "license": "PSF-2.0",
